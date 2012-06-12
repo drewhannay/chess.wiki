@@ -1,2 +1,5 @@
 Welcome to the chess wiki!
 
+This program began in the spring of 2011, when the Wheaton College Software Development class was given the semester-long project to write a chess program. The end-goal of the project was to allow users to play chess using either the standard set of rules or their own custom rules, to replay old games and export games to standard chess notation, to provide an interface for an AI plugin players can compete against, and to play against other users across a networked connection. All of these goals were met by the deadline at the end of the semester, but bugs remained in the system, most notably the networked play, which worked only across the network of the CS lab computers at Wheaton. In addition, there were many features the Software Development class wanted to implement, but ran out of time to attempt, and the user interface was not intuitive. 
+
+So, in 2012, this github repository was created, in hopes of fixing these bugs, improving the user interface, and adding additional features. Anyone is welcome to contribute to this program!
