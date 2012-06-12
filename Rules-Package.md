@@ -1,6 +1,6 @@
 Here follows a brief description of how the Rules package works, and how the different files interact. It is highly encouraged that you read all documentation in the Rules package before attempting to modify code; this page is merely here to help provide some insight on the structure of this package, not as a substitute for reading the documentation. 
 
-# General Layout
+### General Layout
 
 Every chess game will have a single Rules object for each player, which will contain objects to model the different types of customizable rules. These types each have their own class. 
 
@@ -10,9 +10,9 @@ You may have already noticed that these types of rules actually seem more like m
 
 Each method has a corresponding "undo" method, necessary because players are able to undo moves, and because in order to check whether a move would place a player in check, it is necessary to first perform the move, then undo it. There is a similar list of "undo" methods, which are set at runtime using reflection. 
 
-# Rules.java
+### Rules.java
 
 As noted above, each Rules object contains an object for every type of rule. Whenever that rule needs to be applied (or undone), it uses the corresponding object to do so. This class really does very minimal work; it has getters and setters for each of the objects, and calls the execute and undo methods, but delegates most of the real work to its instance variables. 
 
-# Description of the variants each rule type supports
+### Description of the variants each rule type supports
 COMING SOON
