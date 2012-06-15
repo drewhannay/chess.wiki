@@ -56,6 +56,12 @@ public static final int[] MY_FAVORITE_NUMBERS = { 1, 2, 3 };
 // public methods
 // ...
 
+// protected static methods
+// ...
+
+// protected methods
+// ...
+
 // private static methods
 // ...
 
@@ -76,6 +82,9 @@ private static int m_favoriteNumberIndex;
 // private final fields
 private final int m_favoriteNumberValue;
 // ...
+
+// protected fields
+protected int m_secondFavoriteNumber;
 
 // private fields
 private boolean m_hasFavoriteNumber
