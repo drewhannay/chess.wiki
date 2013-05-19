@@ -37,9 +37,9 @@ public static final int[] MY_FAVORITE_NUMBERS = { 1, 2, 3 };
 ```
 * private static final fields should follow the same naming convention as their public counterparts, but should appear at the bottom of the class.
 * Note that the order of qualifiers should always be ```static final```
-* All other member fields follow and be prefixed with m_ and use camelCase for the rest of their names, like this:
+* All other member fields follow and be prefixed with m and use camelCase for the rest of their names, like this:
 ```java
-private boolean m_isFavoriteNumber;
+private boolean mIsFavoriteNumber;
 ```
 * Overall, the ordering of member variables and methods within classes should follow the given outline, where each category is separated by a single blank line:
 ```java
@@ -76,19 +76,19 @@ private static final boolean SHOULD_REFRESH;
 // ...
 
 // private static fields
-private static int m_favoriteNumberIndex;
+private static int mFavoriteNumberIndex;
 // ...
 
 // private final fields
-private final int m_favoriteNumberValue;
+private final int mFavoriteNumberValue;
 // ...
 
 // protected fields
-protected int m_secondFavoriteNumber;
+protected int mSecondFavoriteNumber;
 // ...
 
 // private fields
-private boolean m_hasFavoriteNumber
+private boolean mHasFavoriteNumber
 // ...
 ```
 * If your combination of qualifiers doesn't appear in this outline, you probably shouldn't be using it (sorry folks, no public members here).
