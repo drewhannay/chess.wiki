@@ -1,12 +1,8 @@
 ### Wait, guidelines? What do you mean guidelines?
 
-Yep. Guidelines. Everyone has their own style of coding, which is great and all, but not really the best when it comes to working on a large project with lots of different people. Our goal is to make this as painless as possible though, so there's not actually that much you have to worry about. We've created an Eclipse preferences file that has all our preferred settings in it and included it in the repository along with [instructions for how to import it to Eclipse](https://github.com/drewhannay/chess#running-the-code). So really, there's only a few things you have to remember.
-
-### DON'T MISS THIS PART! IT'S REALLY IMPORTANT!
-You absolutely MUST run the Eclipse "Clean Up" utility on EVERY FILE that you have changed before you make a commit. To run the utility on the currently focused file in Eclipse, just click "Source" in the main menu, then "Clean Up" and step through the wizard. If you forget to run this tool and then make a pull request, there is a **very** strong chance that the admins will not merge your code. They don't have the time to sift through the mess that ensues if you don't run the Clean Up utility.
+Yep. Guidelines. Everyone has their own style of coding, which is great and all, but not really the best when it comes to working on a large project with lots of different people. We try to follow the idiomatic Java guidelines as much as possible though, so there's not actually that much you have to worry about. 
 
 ### Comments
-One thing the clean up utility doesn't do very well is comments. So here's the deal what we expect from you:
 * The only time we want to see block comments is if you're documenting a class, method, or member variable.
 * For anything else, use single line comments, even in a case like this:
 ```java
@@ -18,19 +14,18 @@ int foo = bar;
 * Also note that the first word of the comment is ***not*** capitalized and there is no ending punctuation. This is intentional and should be mimicked by you.
 * ***ALWAYS*** add your line comments ***above*** the code you are commenting, never on the same line like this:
 ```java
-int foo = bar; // this style is BAD. the clean up utility will get confused
+int foo = bar; // this style is BAD
 ```
-* There are many places throughout the code where this practice has not been followed. If you see comments that look like this:
+* There are many places throughout the code where this practice has not been followed and automatic code formatters have made things messy. If you see comments that look like this:
 ```java
 int foo = bar; // oh
                // no
                // bad
-               // utility!
+               // formatter!
 ```
 feel free to fix them! Only fix comments if you're already working in a file and come across an error...don't search through the code to find and fix them.
 
 ### Naming Conventions
-The other thing Eclipse doesn't handle for us very well is naming identifiers and organizing them in the code.  So here's what we expect from you:
 * public static final fields should be placed at the top of the class as the first statements in the code, and named using all capitals and underscores to separate words, like this:
 ```java
 public static final int[] MY_FAVORITE_NUMBERS = { 1, 2, 3 };
